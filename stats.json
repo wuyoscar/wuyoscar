@@ -4,19 +4,19 @@
     "ADMIT": 0,
     "AISafetyHot": 2048,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6333,
-    "Internal-Safety-Collapse": 2279,
+    "GPT-Image2-Skill": 6336,
+    "Internal-Safety-Collapse": 2270,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
     "PaperAsk": 3,
     "VESKI_Colab_Research_Project.": 0,
-    "Vibepost": 97,
+    "Vibepost": 99,
     "arxiv2agent": 12,
-    "jev-skill": 692,
+    "jev-skill": 691,
     "piano-scores": 1,
     "scamworld-bench": 10,
     "wuyoscar": 1
   },
   "repos": 15,
-  "stars": 11477
+  "stars": 11472
 }
