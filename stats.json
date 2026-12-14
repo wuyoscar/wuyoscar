@@ -1,22 +1,23 @@
 {
-  "followers": 291,
+  "followers": 301,
   "repo_stars": {
     "ADMIT": 0,
-    "AISafetyHot": 2048,
+    "AISafetyHot": 2045,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6339,
-    "Internal-Safety-Collapse": 2320,
+    "GPT-Image2-Skill": 6345,
+    "Internal-Safety-Collapse": 2634,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
     "PaperAsk": 3,
     "VESKI_Colab_Research_Project.": 0,
-    "Vibepost": 99,
+    "Vibepost": 98,
     "arxiv2agent": 12,
+    "code2fig": 1,
     "jev-skill": 691,
     "piano-scores": 1,
     "scamworld-bench": 10,
     "wuyoscar": 1
   },
-  "repos": 15,
-  "stars": 11525
+  "repos": 16,
+  "stars": 11842
 }
