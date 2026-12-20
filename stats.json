@@ -1,11 +1,11 @@
 {
-  "followers": 303,
+  "followers": 304,
   "repo_stars": {
     "ADMIT": 0,
-    "AISafetyHot": 2036,
+    "AISafetyHot": 2035,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6380,
-    "Internal-Safety-Collapse": 2773,
+    "GPT-Image2-Skill": 6388,
+    "Internal-Safety-Collapse": 2830,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
     "PaperAsk": 3,
@@ -19,5 +19,5 @@
     "wuyoscar": 1
   },
   "repos": 16,
-  "stars": 12009
+  "stars": 12073
 }
