@@ -18,7 +18,7 @@
 | 96 | <a href="https://github.com/wuyoscar/Vibepost"><img src="./icons/Vibepost.svg" width="32" height="32" alt=""></a> | **[Vibepost](https://github.com/wuyoscar/Vibepost)**<br>Desktop app that lays out Markdown as Xiaohongshu image cards and long images |
 | 66 | <a href="https://github.com/x-zheng16/JustAsk"><img src="./icons/JustAsk.svg" width="32" height="32" alt=""></a> | **[x-zheng16/JustAsk](https://github.com/x-zheng16/JustAsk)**<br>JustAsk: curious code agents reveal system prompts in frontier LLMs. ICML 2026 |
 | 12 | <a href="https://github.com/wuyoscar/arxiv2agent"><img src="./icons/arxiv2agent.svg" width="32" height="32" alt=""></a> | **[arxiv2agent](https://github.com/wuyoscar/arxiv2agent)**<br>Turns arXiv papers into structured, agent-readable digest folders |
-| 10 | <a href="https://github.com/wuyoscar/scamworld-bench"><img src="./icons/scamworld-bench.svg" width="32" height="32" alt=""></a> | **[scamworld-bench](https://github.com/wuyoscar/scamworld-bench)**<br>ScamWorld, an interactive environment for evaluating web agents against online fraud |
+| 11 | <a href="https://github.com/wuyoscar/scamworld-bench"><img src="./icons/scamworld-bench.svg" width="32" height="32" alt=""></a> | **[scamworld-bench](https://github.com/wuyoscar/scamworld-bench)**<br>ScamWorld, an interactive environment for evaluating web agents against online fraud |
 | 8 | <a href="https://github.com/HanxunH/VEX-Bench"><img src="./icons/VEX-Bench.svg" width="32" height="32" alt=""></a> | **[HanxunH/VEX-Bench](https://github.com/HanxunH/VEX-Bench)**<br>Benchmarking verification complexity of LLM-generated misinformation. NeurIPS 2026 |
 
 <!-- PROJECTS:END -->

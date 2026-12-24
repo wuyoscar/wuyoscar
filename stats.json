@@ -1,11 +1,11 @@
 {
-  "followers": 308,
+  "followers": 309,
   "repo_stars": {
     "ADMIT": 0,
-    "AISafetyHot": 2036,
+    "AISafetyHot": 2038,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6403,
-    "Internal-Safety-Collapse": 2830,
+    "GPT-Image2-Skill": 6408,
+    "Internal-Safety-Collapse": 2829,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
     "PaperAsk": 3,
@@ -15,9 +15,9 @@
     "code2fig": 2,
     "jev-skill": 693,
     "piano-scores": 1,
-    "scamworld-bench": 10,
+    "scamworld-bench": 11,
     "wuyoscar": 1
   },
   "repos": 16,
-  "stars": 12088
+  "stars": 12095
 }
