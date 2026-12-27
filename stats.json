@@ -1,10 +1,10 @@
 {
-  "followers": 310,
+  "followers": 311,
   "repo_stars": {
     "ADMIT": 0,
     "AISafetyHot": 2039,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6412,
+    "GPT-Image2-Skill": 6414,
     "Internal-Safety-Collapse": 2827,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
@@ -12,12 +12,12 @@
     "VESKI_Colab_Research_Project.": 0,
     "Vibepost": 96,
     "arxiv2agent": 12,
-    "code2fig": 2,
-    "jev-skill": 693,
+    "code2fig": 4,
+    "jev-skill": 694,
     "piano-scores": 1,
     "scamworld-bench": 11,
     "wuyoscar": 1
   },
   "repos": 16,
-  "stars": 12098
+  "stars": 12103
 }
