@@ -19,6 +19,6 @@
 | 12 | <a href="https://github.com/wuyoscar/arxiv2agent"><img src="./icons/arxiv2agent.svg" width="32" height="32" alt=""></a> | **[arxiv2agent](https://github.com/wuyoscar/arxiv2agent)**<br>Turns arXiv papers into structured, agent-readable digest folders |
 | 11 | <a href="https://github.com/wuyoscar/scamworld-bench"><img src="./icons/scamworld-bench.svg" width="32" height="32" alt=""></a> | **[scamworld-bench](https://github.com/wuyoscar/scamworld-bench)**<br>ScamWorld, an interactive environment for evaluating web agents against online fraud |
 | 8 | <a href="https://github.com/HanxunH/VEX-Bench"><img src="./icons/VEX-Bench.svg" width="32" height="32" alt=""></a> | **[HanxunH/VEX-Bench](https://github.com/HanxunH/VEX-Bench)**<br>Benchmarking verification complexity of LLM-generated misinformation. NeurIPS 2026 |
-| 4 | <a href="https://github.com/wuyoscar/code2fig"><img src="./icons/code2fig.svg" width="32" height="32" alt=""></a> | **[code2fig](https://github.com/wuyoscar/code2fig)**<br>Agent skills that rebuild paper figures as editable code, or draw new ones from an idea |
+| 5 | <a href="https://github.com/wuyoscar/code2fig"><img src="./icons/code2fig.svg" width="32" height="32" alt=""></a> | **[code2fig](https://github.com/wuyoscar/code2fig)**<br>Agent skills that rebuild paper figures as editable code, or draw new ones from an idea |
 
 <!-- PROJECTS:END -->
