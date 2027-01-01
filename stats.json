@@ -2,15 +2,15 @@
   "followers": 314,
   "repo_stars": {
     "ADMIT": 0,
-    "AISafetyHot": 2042,
+    "AISafetyHot": 2043,
     "CLEAR": 0,
-    "GPT-Image2-Skill": 6445,
-    "Internal-Safety-Collapse": 2827,
+    "GPT-Image2-Skill": 6452,
+    "Internal-Safety-Collapse": 2826,
     "KONEKSI-Colab-Research-Project.": 0,
     "MOP_T": 1,
     "PaperAsk": 3,
     "VESKI_Colab_Research_Project.": 0,
-    "Vibepost": 96,
+    "Vibepost": 95,
     "arxiv2agent": 12,
     "code2fig": 5,
     "jev-skill": 693,
@@ -19,5 +19,5 @@
     "wuyoscar": 1
   },
   "repos": 16,
-  "stars": 12138
+  "stars": 12144
 }
